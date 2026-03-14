@@ -1,8 +1,8 @@
 import { useFormik } from 'formik'
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { addNewUser, changeStatus, deleteUser, editUser, searchUser, selectStatus } from './counter/counterSlice'
-import type { RootState } from '../../store/store'
+import type { RootState } from './store/store'
 import { Button, Input, Modal, Select, Switch, Table, Space, Tag } from 'antd'
 import { Link } from 'react-router-dom'
 

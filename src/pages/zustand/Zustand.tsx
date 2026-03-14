@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useTodo } from './store/todo'
 import { useFormik } from 'formik'
 import { Modal, Table, Button, Input, Select, Switch, Space, Tag } from 'antd'

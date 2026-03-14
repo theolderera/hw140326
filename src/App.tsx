@@ -1,4 +1,3 @@
-import React from "react";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Zustand from "./pages/zustand/Zustand";
 import Jotai from "./pages/jotai/Jotai";

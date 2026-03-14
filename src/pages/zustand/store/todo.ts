@@ -9,6 +9,10 @@ interface ITodo {
   data: IData[];
   deleteUser: (id: number) => void;
   addNewUser: (user: Omit<IData, 'id'>) => void;
+  editUser: (id: number, updatedUser: Omit<IData, 'id'>) => void;
+  searchUser: (search: string) => void;
+  selectStatus: (status: boolean) => void;
+  changeStatus: (id: number) => void;
 }
 
 export const useTodo = create<ITodo>((set) => ({
@@ -42,7 +46,7 @@ export const useTodo = create<ITodo>((set) => ({
       data: [...state.data, { ...user, id: Date.now() }]
     }))
   },
-  editUser: (id: number, updatedUser: IData) => {
+  editUser: (id: number, updatedUser: Omit<IData, 'id'>) => {
     set((state) => ({
       data: state.data.map((user) => user.id === id ? { ...user, ...updatedUser } : user)
     }))

@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useAtom, useSetAtom } from 'jotai'
 import { addAtom, changeStatusAtom, dataAtom, deleteAtom, editAtom, searchAtom, selectStatusAtom } from './atoms/configAtom'
 import { useFormik } from 'formik'
